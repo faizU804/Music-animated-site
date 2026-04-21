@@ -1,0 +1,84 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Beginner Guitar Mastery",
+      "slug": "beginner-guitar-mastery",
+      "description": "Learn the fundamentals of guitar playing including chords, strumming, and basic music theory to play your favorite songs with confidence.",
+      "price": 49.99,
+      "instructor": "John Michaels",
+      "isFeatured": true,
+      "image": "https://example.com/images/guitar-mastery.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Piano for Beginners",
+      "slug": "piano-for-beginners",
+      "description": "A step-by-step piano course covering scales, simple melodies, and reading sheet music — ideal for absolute beginners.",
+      "price": 59.99,
+      "instructor": "Emma Clarkson",
+      "isFeatured": false,
+      "image": "https://example.com/images/piano-beginners.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Music Production with FL Studio",
+      "slug": "music-production-fl-studio",
+      "description": "Master digital music production, beat making, and mixing using FL Studio to create professional-quality tracks.",
+      "price": 79.99,
+      "instructor": "David Reynolds",
+      "isFeatured": true,
+      "image": "https://example.com/images/flstudio-course.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Vocal Training and Singing Techniques",
+      "slug": "vocal-training-and-singing-techniques",
+      "description": "Improve your vocal range, tone control, and breathing techniques with expert exercises and guided vocal sessions.",
+      "price": 69.99,
+      "instructor": "Sophia Grant",
+      "isFeatured": false,
+      "image": "https://example.com/images/vocal-training.jpg"
+    },
+    {
+      "id": 5,
+      "title": "DJ Mixing and Live Performance",
+      "slug": "dj-mixing-and-live-performance",
+      "description": "Learn professional DJ mixing techniques, beat matching, and live set preparation using modern digital tools.",
+      "price": 89.99,
+      "instructor": "Carlos Rivera",
+      "isFeatured": true,
+      "image": "https://example.com/images/dj-mixing.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Advanced Music Theory and Composition",
+      "slug": "advanced-music-theory-and-composition",
+      "description": "Deep dive into harmony, counterpoint, and compositional structures to create original and complex musical works.",
+      "price": 99.99,
+      "instructor": "Dr. Alan Foster",
+      "isFeatured": false,
+      "image": "https://example.com/images/music-theory.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Electronic Music Production with Ableton Live",
+      "slug": "electronic-music-production-ableton",
+      "description": "Explore the world of electronic music creation, sound design, and remixing using Ableton Live tools and plugins.",
+      "price": 89.99,
+      "instructor": "Liam Novak",
+      "isFeatured": true,
+      "image": "https://example.com/images/ableton-live.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Film Scoring and Sound Design",
+      "slug": "film-scoring-and-sound-design",
+      "description": "Learn how to compose emotionally engaging soundtracks and design cinematic sound effects for movies and games.",
+      "price": 109.99,
+      "instructor": "Olivia Bennett",
+      "isFeatured": false,
+      "image": "https://example.com/images/film-scoring.jpg"
+    }
+  ]
+}
